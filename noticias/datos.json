@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27T19:58:19.684Z",
+ "actualizado": "2026-11-28T18:58:21.315Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,6 +81,42 @@
  ],
  "items": [
   {
+   "titulo": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "fecha": "2026-11-28T17:45:59.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Vulnerabilidades críticas en Drupal activamente explotadas (PARCHEA!)",
+   "url": "https://blog.segu-info.com.ar/2026/11/vulnerabilidad-critica-en-drupal.html",
+   "fecha": "2026-11-28T17:43:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "fecha": "2026-11-28T15:32:49.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "SAP y 1Password, hackeados: código fuente sustraídos tras brecha en cuentas GitHub",
+   "url": "https://blog.segu-info.com.ar/2026/11/1password-hackeado-datos-de-clientes-y.html",
+   "fecha": "2026-11-28T13:00:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "fecha": "2026-11-28T08:08:11.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
+   "fecha": "2026-11-27T22:01:25.000Z",
+   "fuente": "schneier"
+  },
+  {
    "titulo": "pCloud confirms password manager hack after suspicious login alerts",
    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
    "fecha": "2026-11-27T19:26:04.000Z",
@@ -135,16 +171,16 @@
    "fuente": "schneier"
   },
   {
+   "titulo": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "fecha": "2026-11-27T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
    "titulo": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
    "fecha": "2026-11-27T11:49:34.000Z",
    "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Microsoft removes WSUS server role in Windows Server 2028",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-   "fecha": "2026-11-27T11:18:36.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
@@ -153,16 +189,22 @@
    "fuente": "thehackernews"
   },
   {
-   "titulo": "Drupal warns of new site takeover flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-   "fecha": "2026-11-27T10:10:15.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
    "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
    "fecha": "2026-11-27T09:29:30.000Z",
    "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Escritura parcial de archivos de sesión de PHP en Carbon Black App Control Server de Broadcom",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-parcial-de-archivos-de-sesion-de-php-en-carbon-black-app-control",
+   "fecha": "2026-11-27T08:14:10.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Path Traversal en Medusa de MedusaJS",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/path-traversal-en-medusa-de-medusajs",
+   "fecha": "2026-11-27T08:05:39.000Z",
+   "fuente": "incibe-avisos"
   },
   {
    "titulo": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
@@ -189,12 +231,6 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "fecha": "2026-11-26T15:13:41.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Windows Server 2028: Microsoft anuncia el fin de WSUS, SMBv1, VBScript y Windows PowerShell 5.1",
    "url": "https://blog.segu-info.com.ar/2026/11/windows-server-2028-microsoft-anuncia.html",
    "fecha": "2026-11-26T12:14:00.000Z",
@@ -219,12 +255,6 @@
    "fuente": "incibe-avisos"
   },
   {
-   "titulo": "Cross-Site Scripting almacenado en JobRouter Premium de JobRouter",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-almacenado-en-jobrouter-premium-de-jobrouter",
-   "fecha": "2026-11-26T08:29:05.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
    "titulo": "Base de datos abierta deja expuestos 2.000 millones de registros de credenciales, incluidos tokens de sesión",
    "url": "https://blog.segu-info.com.ar/2026/11/base-de-datos-abierta-deja-expuestos.html",
    "fecha": "2026-11-25T18:15:48.317Z",
@@ -241,12 +271,6 @@
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "fecha": "2026-11-25T12:00:00.000Z",
    "fuente": "cisa"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en la plataforma web de Vorecol",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-la-plataforma-web-de-vorecol",
-   "fecha": "2026-11-25T09:13:41.000Z",
-   "fuente": "incibe-avisos"
   },
   {
    "titulo": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
@@ -291,12 +315,6 @@
    "fuente": "cisa"
   },
   {
-   "titulo": "Danfoss AK-SM 8xxA Series",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-   "fecha": "2026-11-24T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
    "titulo": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
    "url": "https://isc.sans.edu/diary/rss/33550",
    "fecha": "2026-11-24T02:32:00.000Z",
@@ -307,18 +325,6 @@
    "url": "https://isc.sans.edu/diary/rss/33552",
    "fecha": "2026-11-24T02:00:04.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "La botnet BADBOX regresa con una cifra récord de 40.000 millones de solicitudes publicitarias diarias",
-   "url": "https://blog.segu-info.com.ar/2026/11/la-botnet-badbox-regresa-con-una-cifra.html",
-   "fecha": "2026-11-23T15:11:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "Vulnerabilidad en la API de Microsoft Entra Connect Health, ya corregida",
-   "url": "https://blog.segu-info.com.ar/2026/11/vulnerabilidad-en-la-api-de-microsoft.html",
-   "fecha": "2026-11-23T12:10:00.000Z",
-   "fuente": "segu-info"
   },
   {
    "titulo": "Humans Have Rights. Machines Do Not.",
@@ -391,12 +397,6 @@
    "url": "https://www.incibe.es/incibe-cert/blog/guia-de-notificaciones-cra-que-deben-comunicar-los-fabricantes-y-como-utilizar-la",
    "fecha": "2026-11-17T13:08:09.000Z",
    "fuente": "incibe-blog"
-  },
-  {
-   "titulo": "Formal Verification of the Signal Protocol Using AI",
-   "url": "https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html",
-   "fecha": "2026-11-17T12:05:43.000Z",
-   "fuente": "schneier"
   },
   {
    "titulo": "¿Es seguro subir tu pasaporte o documento de identidad a internet?",
