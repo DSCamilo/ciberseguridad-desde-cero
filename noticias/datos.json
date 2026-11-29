@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T18:58:21.315Z",
+ "actualizado": "2026-11-29T19:14:43.334Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,6 +81,42 @@
  ],
  "items": [
   {
+   "titulo": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "fecha": "2026-11-29T15:16:42.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "fecha": "2026-11-29T14:20:29.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "TORtilla with Onion: cómo revelar la dirección IP real de un usuario de Tor Browser con un solo clic",
+   "url": "https://blog.segu-info.com.ar/2026/11/tortilla-with-onion-como-revelar-la.html",
+   "fecha": "2026-11-29T13:00:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33544",
+   "fecha": "2026-11-29T09:24:12.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33542",
+   "fecha": "2026-11-29T09:23:32.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33540",
+   "fecha": "2026-11-29T09:21:14.000Z",
+   "fuente": "sans-isc"
+  },
+  {
    "titulo": "College Board confirms data breach after unauthorized password changes",
    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
    "fecha": "2026-11-28T17:45:59.000Z",
@@ -88,7 +124,7 @@
   },
   {
    "titulo": "Vulnerabilidades críticas en Drupal activamente explotadas (PARCHEA!)",
-   "url": "https://blog.segu-info.com.ar/2026/11/vulnerabilidad-critica-en-drupal.html",
+   "url": "https://blog.segu-info.com.ar/2026/11/vulnerabilidades-criticas-en-drupal.html",
    "fecha": "2026-11-28T17:43:00.000Z",
    "fuente": "segu-info"
   },
@@ -144,18 +180,6 @@
    "titulo": "US Air Force cloud platform reportedly hacked in latest federal breach",
    "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
    "fecha": "2026-11-27T15:09:40.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-   "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-   "fecha": "2026-11-27T15:00:10.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-   "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-   "fecha": "2026-11-27T14:22:06.000Z",
    "fuente": "bleepingcomputer"
   },
   {
@@ -285,12 +309,6 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Explotan una vulnerabilidad crítica en biblioteca Anti-CSRF de ASP.NET, permite RCE sin autenticación",
-   "url": "https://blog.segu-info.com.ar/2026/11/explotan-una-vulnerabilidad-critica-en.html",
-   "fecha": "2026-11-24T13:06:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "We Get the Infrastructure We Pay For",
    "url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
    "fecha": "2026-11-24T12:06:50.000Z",
@@ -361,24 +379,6 @@
    "url": "https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html",
    "fecha": "2026-11-20T12:04:46.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "ISC Stormcast For Friday, November 20th, 2026 https://isc.sans.edu/podcastdetail/10188, (Fri, Nov 20th)",
-   "url": "https://isc.sans.edu/diary/rss/33538",
-   "fecha": "2026-11-20T02:00:02.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "ISC Stormcast For Thursday, November 19th, 2026 https://isc.sans.edu/podcastdetail/10186, (Thu, Nov 19th)",
-   "url": "https://isc.sans.edu/diary/rss/33536",
-   "fecha": "2026-11-19T02:00:03.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Treat Your Honeypot Analysis Like Code: Git, Pull Requests and a Human Gate for AI [Guest Diary], (Wed, Nov 18th)",
-   "url": "https://isc.sans.edu/diary/rss/33534",
-   "fecha": "2026-11-19T01:53:48.000Z",
-   "fuente": "sans-isc"
   },
   {
    "titulo": "France Is Blaming Iran for the Fridge Cyberattack",
