@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T13:28:02.047Z",
+ "actualizado": "2026-12-04T19:44:21.806Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,6 +81,138 @@
  ],
  "items": [
   {
+   "titulo": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "fecha": "2026-12-04T19:18:19.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "fecha": "2026-12-04T18:09:49.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "url": "https://isc.sans.edu/diary/rss/33576",
+   "fecha": "2026-12-04T17:26:31.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "fecha": "2026-12-04T16:16:11.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "fecha": "2026-12-04T15:00:10.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "fecha": "2026-12-04T14:15:23.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "OpenEMR healthcare software bugs exploited for credential theft",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "fecha": "2026-12-04T13:05:24.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+   "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+   "fecha": "2026-12-04T12:02:30.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "fecha": "2026-12-04T12:02:04.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Preparación para la transición a la criptografía poscuántica (1 de...)",
+   "url": "https://blog.segu-info.com.ar/2026/12/preparacion-para-la-transicion-la.html",
+   "fecha": "2026-12-04T11:59:06.984Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "fecha": "2026-12-04T11:36:14.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "fecha": "2026-12-04T11:01:47.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers now exploiting critical Veeam flaws patched in August",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "fecha": "2026-12-04T10:50:25.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "fecha": "2026-12-04T09:56:39.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "fecha": "2026-12-04T09:44:22.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "fecha": "2026-12-04T08:38:40.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "fecha": "2026-12-04T07:26:58.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "fecha": "2026-12-04T07:08:57.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "fecha": "2026-12-04T04:19:14.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+   "url": "https://isc.sans.edu/diary/rss/33574",
+   "fecha": "2026-12-04T02:30:12.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+   "url": "https://isc.sans.edu/diary/rss/33568",
+   "fecha": "2026-12-03T22:54:45.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Vulnerabilidad crítica de 21 años en el kernel de Linux permite eludir firewall con paquetes IPv6 manipulados",
+   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-de-21-anos-en-el.html",
+   "fecha": "2026-12-03T20:18:19.042Z",
+   "fuente": "segu-info"
+  },
+  {
    "titulo": "Guía de defensa frente a ciberataques asistidos por IA",
    "url": "https://blog.segu-info.com.ar/2026/12/guia-de-defensa-frente-ciberataques.html",
    "fecha": "2026-12-03T13:06:00.000Z",
@@ -93,13 +225,7 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "fecha": "2026-12-03T12:34:55.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "NSA Urging Transition to Post-Quantum Cryptography",
+   "titulo": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
    "fecha": "2026-12-03T12:25:37.000Z",
    "fuente": "schneier"
@@ -111,16 +237,10 @@
    "fuente": "schneier"
   },
   {
-   "titulo": "Patches Take Weeks, Here's What to Do Until Then",
-   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "fecha": "2026-12-03T12:03:32.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "UK announces ransomware payment ban for public sector orgs",
-   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "fecha": "2026-12-03T11:33:14.000Z",
-   "fuente": "bleepingcomputer"
+   "titulo": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "fecha": "2026-12-03T12:00:00.000Z",
+   "fuente": "cisa"
   },
   {
    "titulo": "Cross-Site Scripting (XSS) almacenado en GoAnywhere MFT de Fortra",
@@ -135,58 +255,10 @@
    "fuente": "incibe-avisos"
   },
   {
-   "titulo": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "fecha": "2026-12-03T10:20:08.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-   "fecha": "2026-12-03T09:33:45.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "fecha": "2026-12-03T09:08:34.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "fecha": "2026-12-03T08:56:46.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Múltiples vulnerabilidades de XSS en la aplicación web de GVET",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-de-xss-en-la-aplicacion-web-de-gvet",
    "fecha": "2026-12-03T08:41:32.000Z",
    "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "fecha": "2026-12-03T07:25:58.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "fecha": "2026-12-03T07:03:36.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "fecha": "2026-12-03T06:44:42.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "fecha": "2026-12-03T05:44:47.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
@@ -207,34 +279,10 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "fecha": "2026-12-02T22:32:39.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "fecha": "2026-12-02T21:06:22.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "New TZRat Android malware silently livestreams victims’ screens",
-   "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "fecha": "2026-12-02T20:57:23.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
    "url": "https://isc.sans.edu/diary/rss/33570",
    "fecha": "2026-12-02T20:15:39.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "fecha": "2026-12-02T19:30:57.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
@@ -247,12 +295,6 @@
    "url": "https://blog.segu-info.com.ar/2026/12/usb2shell-vulnerabilidad-en-el-kernel.html",
    "fecha": "2026-12-02T18:00:00.000Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "fecha": "2026-12-02T15:30:43.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -297,12 +339,6 @@
    "fuente": "sans-isc"
   },
   {
-   "titulo": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/rss/33564",
-   "fecha": "2026-12-01T13:13:06.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "Más de la mitad de los sitios WordPress utilizan versiones de PHP que quedarán sin soporte oficial en enero de 2027",
    "url": "https://blog.segu-info.com.ar/2026/11/mas-de-la-mitad-de-los-sitios-wordpress.html",
    "fecha": "2026-12-01T12:30:00.000Z",
@@ -333,22 +369,10 @@
    "fuente": "cisa"
   },
   {
-   "titulo": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/rss/33560",
-   "fecha": "2026-12-01T02:00:02.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "Will AI Break Cryptography This Week?",
    "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
    "fecha": "2026-11-30T17:45:16.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-   "url": "https://isc.sans.edu/diary/rss/33556",
-   "fecha": "2026-11-30T16:34:34.000Z",
-   "fuente": "sans-isc"
   },
   {
    "titulo": "Reclaiming AI for the Public Good",
@@ -357,33 +381,9 @@
    "fuente": "schneier"
   },
   {
-   "titulo": "¿El principio del fin de la criptografía actual? Nace el CIRG en medio de rumores sobre RSA, P vs. NP y la Inteligencia Artificial",
-   "url": "https://blog.segu-info.com.ar/2026/11/el-principio-del-fin-de-la-criptografia.html",
-   "fecha": "2026-11-30T12:02:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "fecha": "2026-11-30T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "TORtilla with Onion: cómo revelar la dirección IP real de un usuario de Tor Browser con un solo clic",
-   "url": "https://blog.segu-info.com.ar/2026/11/tortilla-with-onion-como-revelar-la.html",
-   "fecha": "2026-11-29T13:00:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "Friday Squid Blogging: Giant Squid in Newfoundland",
    "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
    "fecha": "2026-11-27T22:01:25.000Z",
-   "fuente": "schneier"
-  },
-  {
-   "titulo": "Recent Outages Have Economic Causes",
-   "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-   "fecha": "2026-11-27T12:02:23.000Z",
    "fuente": "schneier"
   },
   {
@@ -534,12 +534,6 @@
    "titulo": "Dos fallos en LibreOffice y OpenOffice permiten ejecutar código al abrir hojas de cálculo sin avisos de macros",
    "url": "https://unaaldia.hispasec.com/dos-fallos-en-libreoffice-y-openoffice-permiten-ejecutar-codigo-al-abrir-hojas-de-calculo-sin-avisos-de-macros/?utm_source=rss&utm_medium=rss&utm_campaign=dos-fallos-en-libreoffice-y-openoffice-permiten-ejecutar-codigo-al-abrir-hojas-de-calculo-sin-avisos-de-macros",
    "fecha": "2026-10-06T13:08:29.000Z",
-   "fuente": "hispasec"
-  },
-  {
-   "titulo": "Una vulnerabilidad crítica en Rejetto HFS permite falsificar sesiones de administrador y ejecutar código",
-   "url": "https://unaaldia.hispasec.com/una-vulnerabilidad-critica-en-rejetto-hfs-permite-falsificar-sesiones-de-administrador-y-ejecutar-codigo/?utm_source=rss&utm_medium=rss&utm_campaign=una-vulnerabilidad-critica-en-rejetto-hfs-permite-falsificar-sesiones-de-administrador-y-ejecutar-codigo",
-   "fecha": "2026-10-05T12:59:09.000Z",
    "fuente": "hispasec"
   }
  ]
