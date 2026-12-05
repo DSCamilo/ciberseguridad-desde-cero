@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T19:44:21.806Z",
+ "actualizado": "2026-12-05T19:15:16.990Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,6 +81,84 @@
  ],
  "items": [
   {
+   "titulo": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "fecha": "2026-12-05T18:12:30.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "fecha": "2026-12-05T17:28:53.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "fecha": "2026-12-05T15:05:15.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "fecha": "2026-12-05T14:10:19.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Cryptopocalypse (o toda la 💩 de las compañias de IA)",
+   "url": "https://blog.segu-info.com.ar/2026/12/criptopocalipsis.html",
+   "fecha": "2026-12-05T13:00:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "fecha": "2026-12-05T11:17:01.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "fecha": "2026-12-05T11:16:48.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "fecha": "2026-12-05T11:04:59.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "fecha": "2026-12-05T05:55:22.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "fecha": "2026-12-05T05:51:09.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+   "fecha": "2026-12-04T22:03:12.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "fecha": "2026-12-04T21:56:42.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "La NSA insta a una transición rápida a la criptografía poscuántica y anuncio de Google sobre P-256",
+   "url": "https://blog.segu-info.com.ar/2026/12/la-nsa-insta-una-transicion-rapida-la.html",
+   "fecha": "2026-12-04T21:07:45.464Z",
+   "fuente": "segu-info"
+  },
+  {
    "titulo": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
    "fecha": "2026-12-04T19:18:19.000Z",
@@ -129,10 +207,10 @@
    "fuente": "schneier"
   },
   {
-   "titulo": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "fecha": "2026-12-04T12:02:04.000Z",
-   "fuente": "thehackernews"
+   "titulo": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "fecha": "2026-12-04T12:00:00.000Z",
+   "fuente": "cisa"
   },
   {
    "titulo": "Preparación para la transición a la criptografía poscuántica (1 de...)",
@@ -141,58 +219,22 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "fecha": "2026-12-04T11:36:14.000Z",
-   "fuente": "thehackernews"
+   "titulo": "Escritura fuera de límites en Hyprland de hyprwm",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-fuera-de-limites-en-hyprland-de-hyprwm",
+   "fecha": "2026-12-04T09:34:16.000Z",
+   "fuente": "incibe-avisos"
   },
   {
-   "titulo": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "fecha": "2026-12-04T11:01:47.000Z",
-   "fuente": "thehackernews"
+   "titulo": "Múltiples vulnerabilidades en productos de Mitel",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-0",
+   "fecha": "2026-12-04T08:36:04.000Z",
+   "fuente": "incibe-avisos"
   },
   {
-   "titulo": "Hackers now exploiting critical Veeam flaws patched in August",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "fecha": "2026-12-04T10:50:25.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "fecha": "2026-12-04T09:56:39.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-   "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-   "fecha": "2026-12-04T09:44:22.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "fecha": "2026-12-04T08:38:40.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "fecha": "2026-12-04T07:26:58.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "fecha": "2026-12-04T07:08:57.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "fecha": "2026-12-04T04:19:14.000Z",
-   "fuente": "thehackernews"
+   "titulo": "Múltiples vulnerabilidades en Central Management System de Synology",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-central-management-system-de-synology",
+   "fecha": "2026-12-04T08:36:03.000Z",
+   "fuente": "incibe-avisos"
   },
   {
    "titulo": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
@@ -255,12 +297,6 @@
    "fuente": "incibe-avisos"
   },
   {
-   "titulo": "Múltiples vulnerabilidades de XSS en la aplicación web de GVET",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-de-xss-en-la-aplicacion-web-de-gvet",
-   "fecha": "2026-12-03T08:41:32.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
    "titulo": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
    "url": "https://isc.sans.edu/diary/rss/33546",
    "fecha": "2026-12-03T03:17:01.000Z",
@@ -303,12 +339,6 @@
    "fuente": "krebs"
   },
   {
-   "titulo": "Tarpits y Laberintos digitales para atrapar y engañar a los bots de IA",
-   "url": "https://blog.segu-info.com.ar/2026/12/tarpits-y-laberintos-digitales-para.html",
-   "fecha": "2026-12-02T12:08:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "Location Detection Using Quantum Mechanics",
    "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
    "fecha": "2026-12-02T12:04:37.000Z",
@@ -321,28 +351,10 @@
    "fuente": "cisa"
   },
   {
-   "titulo": "Múltiples vulnerabilidades en PowerISO de PowerISO Computing",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-poweriso-de-poweriso-computing",
-   "fecha": "2026-12-02T09:46:17.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en Networking Central On-Premises de HPE",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-networking-central-premises-de-hpe",
-   "fecha": "2026-12-02T09:19:37.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
    "titulo": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
    "url": "https://isc.sans.edu/diary/rss/33566",
    "fecha": "2026-12-02T02:00:02.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Más de la mitad de los sitios WordPress utilizan versiones de PHP que quedarán sin soporte oficial en enero de 2027",
-   "url": "https://blog.segu-info.com.ar/2026/11/mas-de-la-mitad-de-los-sitios-wordpress.html",
-   "fecha": "2026-12-01T12:30:00.000Z",
-   "fuente": "segu-info"
   },
   {
    "titulo": "A Three-Point Plan for AI Regulation",
@@ -363,12 +375,6 @@
    "fuente": "cisa"
   },
   {
-   "titulo": "WAGO OS Linux",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-   "fecha": "2026-12-01T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
    "titulo": "Will AI Break Cryptography This Week?",
    "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
    "fecha": "2026-11-30T17:45:16.000Z",
@@ -378,12 +384,6 @@
    "titulo": "Reclaiming AI for the Public Good",
    "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
    "fecha": "2026-11-30T12:03:29.000Z",
-   "fuente": "schneier"
-  },
-  {
-   "titulo": "Friday Squid Blogging: Giant Squid in Newfoundland",
-   "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-   "fecha": "2026-11-27T22:01:25.000Z",
    "fuente": "schneier"
   },
   {
@@ -528,12 +528,6 @@
    "titulo": "Atacantes aprovechan un fallo crítico en Atlassian Data Center tras publicarse una prueba de concepto",
    "url": "https://unaaldia.hispasec.com/atacantes-aprovechan-un-fallo-critico-en-atlassian-data-center-tras-publicarse-una-prueba-de-concepto/?utm_source=rss&utm_medium=rss&utm_campaign=atacantes-aprovechan-un-fallo-critico-en-atlassian-data-center-tras-publicarse-una-prueba-de-concepto",
    "fecha": "2026-10-07T15:02:58.000Z",
-   "fuente": "hispasec"
-  },
-  {
-   "titulo": "Dos fallos en LibreOffice y OpenOffice permiten ejecutar código al abrir hojas de cálculo sin avisos de macros",
-   "url": "https://unaaldia.hispasec.com/dos-fallos-en-libreoffice-y-openoffice-permiten-ejecutar-codigo-al-abrir-hojas-de-calculo-sin-avisos-de-macros/?utm_source=rss&utm_medium=rss&utm_campaign=dos-fallos-en-libreoffice-y-openoffice-permiten-ejecutar-codigo-al-abrir-hojas-de-calculo-sin-avisos-de-macros",
-   "fecha": "2026-10-06T13:08:29.000Z",
    "fuente": "hispasec"
   }
  ]
