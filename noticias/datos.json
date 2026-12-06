@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T19:15:16.990Z",
+ "actualizado": "2026-12-06T19:17:37.558Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,6 +81,42 @@
  ],
  "items": [
   {
+   "titulo": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "fecha": "2026-12-06T18:36:49.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "fecha": "2026-12-06T17:23:14.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "fecha": "2026-12-06T15:13:25.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Bitcoin no le debe a la NSA una actualización apurada",
+   "url": "https://blog.segu-info.com.ar/2026/12/bitcoin-no-le-debe-la-nsa-una.html",
+   "fecha": "2026-12-06T12:30:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "fecha": "2026-12-05T20:33:30.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "fecha": "2026-12-05T19:29:11.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
    "titulo": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
    "fecha": "2026-12-05T18:12:30.000Z",
@@ -159,18 +195,6 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "fecha": "2026-12-04T19:18:19.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "fecha": "2026-12-04T18:09:49.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
    "url": "https://isc.sans.edu/diary/rss/33576",
    "fecha": "2026-12-04T17:26:31.000Z",
@@ -181,24 +205,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
    "fecha": "2026-12-04T16:16:11.000Z",
    "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "fecha": "2026-12-04T15:00:10.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "fecha": "2026-12-04T14:15:23.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "OpenEMR healthcare software bugs exploited for credential theft",
-   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "fecha": "2026-12-04T13:05:24.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "Detecting Police Cars Using Wi-Fi and Bluetooth",
@@ -325,12 +331,6 @@
    "url": "https://isc.sans.edu/diary/rss/33562",
    "fecha": "2026-12-02T19:03:55.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "USB2Shell: vulnerabilidad en el kernel de Linux permite que dispositivos USB maliciosos obtengan acceso root",
-   "url": "https://blog.segu-info.com.ar/2026/12/usb2shell-vulnerabilidad-en-el-kernel.html",
-   "fecha": "2026-12-02T18:00:00.000Z",
-   "fuente": "segu-info"
   },
   {
    "titulo": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -522,12 +522,6 @@
    "titulo": "Un ciberataque apaga vitrinas frigoríficas en supermercados franceses",
    "url": "https://unaaldia.hispasec.com/un-ciberataque-apaga-vitrinas-frigorificas-en-supermercados-franceses/?utm_source=rss&utm_medium=rss&utm_campaign=un-ciberataque-apaga-vitrinas-frigorificas-en-supermercados-franceses",
    "fecha": "2026-10-14T10:36:08.000Z",
-   "fuente": "hispasec"
-  },
-  {
-   "titulo": "Atacantes aprovechan un fallo crítico en Atlassian Data Center tras publicarse una prueba de concepto",
-   "url": "https://unaaldia.hispasec.com/atacantes-aprovechan-un-fallo-critico-en-atlassian-data-center-tras-publicarse-una-prueba-de-concepto/?utm_source=rss&utm_medium=rss&utm_campaign=atacantes-aprovechan-un-fallo-critico-en-atlassian-data-center-tras-publicarse-una-prueba-de-concepto",
-   "fecha": "2026-10-07T15:02:58.000Z",
    "fuente": "hispasec"
   }
  ]
