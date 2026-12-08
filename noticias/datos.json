@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T19:17:37.558Z",
+ "actualizado": "2026-12-08T00:32:30.809Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,22 +81,148 @@
  ],
  "items": [
   {
-   "titulo": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "fecha": "2026-12-06T18:36:49.000Z",
+   "titulo": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "fecha": "2026-12-07T22:32:02.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "FBI urges automated defenses against AI-powered cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "fecha": "2026-12-06T17:23:14.000Z",
+   "titulo": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "fecha": "2026-12-07T22:15:18.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "Monash IVF data breach exposes fertility, patient data",
-   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "fecha": "2026-12-06T15:13:25.000Z",
+   "titulo": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+   "url": "https://isc.sans.edu/diary/rss/33584",
+   "fecha": "2026-12-07T21:49:52.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "LG Energy Solution cyberattack disrupts global production",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "fecha": "2026-12-07T20:30:40.000Z",
    "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+   "url": "https://isc.sans.edu/diary/rss/33582",
+   "fecha": "2026-12-07T20:05:35.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "fecha": "2026-12-07T18:25:28.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "fecha": "2026-12-07T17:50:04.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "fecha": "2026-12-07T16:12:42.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "fecha": "2026-12-07T15:00:10.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "fecha": "2026-12-07T14:51:42.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "fecha": "2026-12-07T13:44:30.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "fecha": "2026-12-07T12:56:26.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "TeamViewer urges customers to patch max severity RCE chain",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "fecha": "2026-12-07T12:21:42.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Criptografía poscuántica: ¿está preparado el Estado argentino para PQC y los cambios de Chrome en 2027?",
+   "url": "https://blog.segu-info.com.ar/2026/12/criptografia-poscuantica-esta-preparado.html",
+   "fecha": "2026-12-07T12:07:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Privacy Violations in LLMs",
+   "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+   "fecha": "2026-12-07T12:03:20.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "fecha": "2026-12-07T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "fecha": "2026-12-07T11:39:40.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "fecha": "2026-12-07T11:18:27.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Vulnerabilidad Zero-Day en Microsoft Exchange (CVE-2026-145693), bajo ataque activo y sin parche disponible",
+   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-zero-day-en-microsoft.html",
+   "fecha": "2026-12-07T11:00:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "fecha": "2026-12-07T08:28:10.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "fecha": "2026-12-07T06:16:21.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "fecha": "2026-12-07T05:42:14.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+   "url": "https://isc.sans.edu/diary/rss/33580",
+   "fecha": "2026-12-07T02:15:11.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "url": "https://isc.sans.edu/diary/rss/33578",
+   "fecha": "2026-12-06T21:21:01.000Z",
+   "fuente": "sans-isc"
   },
   {
    "titulo": "Bitcoin no le debe a la NSA una actualización apurada",
@@ -105,88 +231,16 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Mixpanel discloses new security breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "fecha": "2026-12-05T20:33:30.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "fecha": "2026-12-05T19:29:11.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "fecha": "2026-12-05T18:12:30.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "fecha": "2026-12-05T17:28:53.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "GL.iNet admits using reverse shells on routers during breach response",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "fecha": "2026-12-05T15:05:15.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "fecha": "2026-12-05T14:10:19.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "Cryptopocalypse (o toda la 💩 de las compañias de IA)",
    "url": "https://blog.segu-info.com.ar/2026/12/criptopocalipsis.html",
    "fecha": "2026-12-05T13:00:00.000Z",
    "fuente": "segu-info"
   },
   {
-   "titulo": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "fecha": "2026-12-05T11:17:01.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "The State of Cybersecurity in the Age of AI",
-   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "fecha": "2026-12-05T11:16:48.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "fecha": "2026-12-05T11:04:59.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "fecha": "2026-12-05T05:55:22.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "fecha": "2026-12-05T05:51:09.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Friday Squid Blogging: Giant Squid in Newfoundland",
    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
    "fecha": "2026-12-04T22:03:12.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "G.SKILL website hacked to distribute malware in software downloads",
-   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "fecha": "2026-12-04T21:56:42.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "La NSA insta a una transición rápida a la criptografía poscuántica y anuncio de Google sobre P-256",
@@ -199,12 +253,6 @@
    "url": "https://isc.sans.edu/diary/rss/33576",
    "fecha": "2026-12-04T17:26:31.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "fecha": "2026-12-04T16:16:11.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "Detecting Police Cars Using Wi-Fi and Bluetooth",
@@ -267,12 +315,6 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Kit de herramientas para fraude en Android \"Godfather Tech\" afecta a 182 entidades",
-   "url": "https://blog.segu-info.com.ar/2026/12/kit-de-herramientas-para-fraude-en.html",
-   "fecha": "2026-12-03T12:55:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
    "fecha": "2026-12-03T12:25:37.000Z",
@@ -309,30 +351,6 @@
    "fuente": "sans-isc"
   },
   {
-   "titulo": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-   "url": "https://isc.sans.edu/diary/rss/33572",
-   "fecha": "2026-12-03T02:00:03.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "La NSA insta a adoptar de inmediato una seguridad resistente a la computación cuántica",
-   "url": "https://blog.segu-info.com.ar/2026/12/la-nsa-insta-adoptar-de-inmediato-una.html",
-   "fecha": "2026-12-02T22:52:24.684Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-   "url": "https://isc.sans.edu/diary/rss/33570",
-   "fecha": "2026-12-02T20:15:39.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/rss/33562",
-   "fecha": "2026-12-02T19:03:55.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "Lawmakers Probe Data Security at ID Verification Firms",
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "fecha": "2026-12-02T15:17:48.000Z",
@@ -351,12 +369,6 @@
    "fuente": "cisa"
   },
   {
-   "titulo": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-   "url": "https://isc.sans.edu/diary/rss/33566",
-   "fecha": "2026-12-02T02:00:02.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "A Three-Point Plan for AI Regulation",
    "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
    "fecha": "2026-12-01T12:02:04.000Z",
@@ -369,21 +381,9 @@
    "fuente": "cisa"
   },
   {
-   "titulo": "OFFIS DCMTK (DICOM Toolkit)",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-   "fecha": "2026-12-01T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
    "titulo": "Will AI Break Cryptography This Week?",
    "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
    "fecha": "2026-11-30T17:45:16.000Z",
-   "fuente": "schneier"
-  },
-  {
-   "titulo": "Reclaiming AI for the Public Good",
-   "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-   "fecha": "2026-11-30T12:03:29.000Z",
    "fuente": "schneier"
   },
   {
