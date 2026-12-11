@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T01:31:09.437Z",
+ "actualizado": "2026-12-11T04:25:26.117Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,28 +81,220 @@
  ],
  "items": [
   {
-   "titulo": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "fecha": "2026-12-09T23:05:10.000Z",
+   "titulo": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+   "url": "https://isc.sans.edu/diary/rss/33606",
+   "fecha": "2026-12-11T02:00:03.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+   "url": "https://isc.sans.edu/diary/rss/33604",
+   "fecha": "2026-12-11T00:05:04.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+   "url": "https://isc.sans.edu/diary/rss/33602",
+   "fecha": "2026-12-11T00:04:25.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "fecha": "2026-12-10T23:15:51.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "IIS2Bleed: Investigadores convierten una falla de Windows catalogada de 7.5 en un RCE no autenticado en servidores IIS",
-   "url": "https://blog.segu-info.com.ar/2026/12/iis2bleed-investigadores-convierten-una.html",
-   "fecha": "2026-12-09T21:07:07.754Z",
+   "titulo": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "fecha": "2026-12-10T22:37:40.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "fecha": "2026-12-10T21:38:10.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+   "url": "https://isc.sans.edu/diary/rss/33600",
+   "fecha": "2026-12-10T20:25:34.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "fecha": "2026-12-10T20:18:19.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Biblioteca orjson de Python (238 millones de descargas mensuales) presenta vulnerabilidades de ejecución de código sin parchear",
+   "url": "https://blog.segu-info.com.ar/2026/12/biblioteca-orjson-de-python-238.html",
+   "fecha": "2026-12-10T20:07:48.604Z",
    "fuente": "segu-info"
   },
   {
-   "titulo": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "fecha": "2026-12-09T20:57:15.000Z",
+   "titulo": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "fecha": "2026-12-10T19:39:59.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "fecha": "2026-12-09T20:11:08.000Z",
+   "titulo": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "fecha": "2026-12-10T18:44:25.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "fecha": "2026-12-10T18:18:28.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "fecha": "2026-12-10T18:07:02.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "fecha": "2026-12-10T17:43:18.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "fecha": "2026-12-10T17:28:06.000Z",
    "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "fecha": "2026-12-10T17:14:11.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "fecha": "2026-12-10T16:23:21.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Nginx y Apache revelan fallas de seguridad que podrían permitir bloquear servidores web y fuga de datos",
+   "url": "https://blog.segu-info.com.ar/2026/12/nginx-y-apache-revelan-fallas-de.html",
+   "fecha": "2026-12-10T15:30:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Nestlé confirms cyberattack impacting customer, partner data",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "fecha": "2026-12-10T14:04:41.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "fecha": "2026-12-10T14:00:57.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Actualizaciones de seguridad de DICIEMBRE para todas las empresas",
+   "url": "https://blog.segu-info.com.ar/2026/12/microsoft-corrige-una-cifra-record-de.html",
+   "fecha": "2026-12-10T12:08:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Character.ai Wants to Sell Its Personal Data",
+   "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+   "fecha": "2026-12-10T12:03:43.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "fecha": "2026-12-10T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Systerel S2OPC",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+   "fecha": "2026-12-10T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Sunhillo Sureline",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+   "fecha": "2026-12-10T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+   "fecha": "2026-12-10T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Dynon SkyView HDX EFIS",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+   "fecha": "2026-12-10T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+   "fecha": "2026-12-10T11:19:29.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "fecha": "2026-12-10T10:45:54.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
+   "url": "https://isc.sans.edu/diary/rss/33598",
+   "fecha": "2026-12-10T10:35:11.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Múltiples vulnerabilidades en productos de Fortinet",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-fortinet-5",
+   "fecha": "2026-12-10T09:04:58.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Boletín de seguridad de Atlassian: diciembre de 2026",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-atlassian-diciembre-de-2026",
+   "fecha": "2026-12-10T09:04:57.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Inyección de código en BIG-IP APM de F5",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-big-ip-apm-de-f5",
+   "fecha": "2026-12-10T09:04:56.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Inyección de código en Secure Email Gateway de Cisco",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-secure-email-gateway-de-cisco",
+   "fecha": "2026-12-10T09:04:55.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Validación incorrecta de certificados X.509 en Mbed TLS",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/validacion-incorrecta-de-certificados-x509-en-mbed-tls",
+   "fecha": "2026-12-10T08:31:57.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "IIS2Bleed: Investigadores convierten una falla de Windows en un RCE no autenticado en servidores IIS (CVE-2026-145705)",
+   "url": "https://blog.segu-info.com.ar/2026/12/iis2bleed-investigadores-convierten-una.html",
+   "fecha": "2026-12-09T21:07:07.754Z",
+   "fuente": "segu-info"
   },
   {
    "titulo": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
@@ -123,130 +315,16 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "fecha": "2026-12-09T17:28:54.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "fecha": "2026-12-09T15:52:58.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "fecha": "2026-12-09T15:01:11.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "fecha": "2026-12-09T14:54:01.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "fecha": "2026-12-09T14:27:04.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-   "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "fecha": "2026-12-09T12:40:00.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Preparación para la transición a la criptografía poscuántica (2 de...)",
    "url": "https://blog.segu-info.com.ar/2026/12/inventariocriptograficoinicialpqc.html",
    "fecha": "2026-12-09T12:32:00.000Z",
    "fuente": "segu-info"
   },
   {
-   "titulo": "Múltiples vulnerabilidades en productos de Siemens",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
-   "fecha": "2026-12-09T12:21:12.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
    "titulo": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
    "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
    "fecha": "2026-12-09T12:03:32.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "fecha": "2026-12-09T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "fecha": "2026-12-09T11:56:28.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "fecha": "2026-12-09T11:30:00.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "fecha": "2026-12-09T11:26:24.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en productos de HPE",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-5",
-   "fecha": "2026-12-09T11:10:37.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "fecha": "2026-12-09T11:07:42.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en productos de Ivanti",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-ivanti-6",
-   "fecha": "2026-12-09T11:06:34.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en productos de MediaTek",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mediatek-2",
-   "fecha": "2026-12-09T11:02:29.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "fecha": "2026-12-09T11:00:00.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Boletín de seguridad de Android: diciembre 2026",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-android-diciembre-2026",
-   "fecha": "2026-12-09T10:52:43.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Ivanti warns of max-severity ITSM remote code execution flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "fecha": "2026-12-09T10:50:25.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "fecha": "2026-12-09T07:04:21.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
@@ -261,12 +339,6 @@
    "fuente": "krebs"
   },
   {
-   "titulo": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
-   "url": "https://isc.sans.edu/diary/rss/33588",
-   "fecha": "2026-12-08T22:19:54.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "HashiCorp insta a a pausar las actualizaciones automatizadas de Terraform y Vault tras un ataque a la CI",
    "url": "https://blog.segu-info.com.ar/2026/12/hashicorp-insta-a-pausar-las.html",
    "fecha": "2026-12-08T19:23:50.233Z",
@@ -279,82 +351,16 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Linux publica más de 2.300 avisos CVE en 2 semanas, incluida una vulnerabilidad de secuestro de puertos TCP de 9 años",
-   "url": "https://blog.segu-info.com.ar/2026/12/linux-publica-mas-de-2300-avisos-cve-en.html",
-   "fecha": "2026-12-08T12:15:13.984Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "What Apple Knows About Its Users",
    "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
    "fecha": "2026-12-08T12:07:27.000Z",
    "fuente": "schneier"
   },
   {
-   "titulo": "Siemens Industrial Edge Management Pro/Virtual",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-   "fecha": "2026-12-08T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Siemens Mendix OIDC Provider",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-   "fecha": "2026-12-08T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "CEFALY Connected",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-   "fecha": "2026-12-08T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Siemens Mendix Runtime",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-   "fecha": "2026-12-08T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
-   "url": "https://isc.sans.edu/diary/rss/33586",
-   "fecha": "2026-12-08T02:00:03.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-   "url": "https://isc.sans.edu/diary/rss/33584",
-   "fecha": "2026-12-07T21:49:52.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-   "url": "https://isc.sans.edu/diary/rss/33582",
-   "fecha": "2026-12-07T20:05:35.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Criptografía poscuántica: ¿está preparado el Estado argentino para PQC y los cambios de Chrome en 2027?",
-   "url": "https://blog.segu-info.com.ar/2026/12/criptografia-poscuantica-esta-preparado.html",
-   "fecha": "2026-12-07T12:07:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "Privacy Violations in LLMs",
    "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
    "fecha": "2026-12-07T12:03:20.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "Vulnerabilidad Zero-Day en Microsoft Exchange (CVE-2026-145693), bajo ataque activo y sin parche disponible",
-   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-zero-day-en-microsoft.html",
-   "fecha": "2026-12-07T11:00:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-   "url": "https://isc.sans.edu/diary/rss/33580",
-   "fecha": "2026-12-07T02:15:11.000Z",
-   "fuente": "sans-isc"
   },
   {
    "titulo": "Friday Squid Blogging: Giant Squid in Newfoundland",
@@ -385,12 +391,6 @@
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "fecha": "2026-12-02T15:17:48.000Z",
    "fuente": "krebs"
-  },
-  {
-   "titulo": "Location Detection Using Quantum Mechanics",
-   "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-   "fecha": "2026-12-02T12:04:37.000Z",
-   "fuente": "schneier"
   },
   {
    "titulo": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
