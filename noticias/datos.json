@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T02:56:25.018Z",
+ "actualizado": "2026-12-14T02:29:50.659Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -80,6 +80,36 @@
   }
  ],
  "items": [
+  {
+   "titulo": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+   "url": "https://isc.sans.edu/diary/rss/33620",
+   "fecha": "2026-12-14T02:00:02.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "fecha": "2026-12-13T15:26:13.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "url": "https://isc.sans.edu/diary/rss/33618",
+   "fecha": "2026-12-13T15:02:32.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "ARTEX: defensa contra agentes de IA que automatizan ataques",
+   "url": "https://blog.segu-info.com.ar/2026/12/artex-defensa-contra-agentes-de-ia-que.html",
+   "fecha": "2026-12-13T14:30:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "fecha": "2026-12-13T06:14:43.000Z",
+   "fuente": "thehackernews"
+  },
   {
    "titulo": "EVE Online data breach exposes players' real-world identities",
    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -171,12 +201,6 @@
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "FL Studio tells users 'please update' to fix code execution flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "fecha": "2026-12-11T17:30:58.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
    "fecha": "2026-12-11T16:41:37.000Z",
@@ -223,12 +247,6 @@
    "url": "https://isc.sans.edu/diary/rss/33608",
    "fecha": "2026-12-11T12:00:14.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "fecha": "2026-12-11T12:00:03.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -327,12 +345,6 @@
    "fuente": "cisa"
   },
   {
-   "titulo": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-   "url": "https://isc.sans.edu/diary/rss/33598",
-   "fecha": "2026-12-10T10:35:11.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "Múltiples vulnerabilidades en productos de Fortinet",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-fortinet-5",
    "fecha": "2026-12-10T09:04:58.000Z",
@@ -349,18 +361,6 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-big-ip-apm-de-f5",
    "fecha": "2026-12-10T09:04:56.000Z",
    "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "IIS2Bleed: Investigadores convierten una falla de Windows en un RCE no autenticado en servidores IIS (CVE-2026-145705)",
-   "url": "https://blog.segu-info.com.ar/2026/12/iis2bleed-investigadores-convierten-una.html",
-   "fecha": "2026-12-09T21:07:07.754Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-   "url": "https://isc.sans.edu/diary/rss/33592",
-   "fecha": "2026-12-09T18:20:17.000Z",
-   "fuente": "sans-isc"
   },
   {
    "titulo": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
@@ -516,18 +516,6 @@
    "titulo": "PHP publica parches de urgencia por dos fallos críticos PHP2Shell con intentos de explotación",
    "url": "https://unaaldia.hispasec.com/php-publica-parches-de-urgencia-por-dos-fallos-criticos-php2shell-con-intentos-de-explotacion/?utm_source=rss&utm_medium=rss&utm_campaign=php-publica-parches-de-urgencia-por-dos-fallos-criticos-php2shell-con-intentos-de-explotacion",
    "fecha": "2026-10-21T19:41:51.000Z",
-   "fuente": "hispasec"
-  },
-  {
-   "titulo": "Phishing a huéspedes con datos reales de reservas: cómo se produce y cómo evitarlo",
-   "url": "https://www.incibe.es/incibe-cert/blog/phishing-huespedes-con-datos-reales-de-reservas-como-se-produce-y-como-evitarlo",
-   "fecha": "2026-10-14T12:01:11.000Z",
-   "fuente": "incibe-blog"
-  },
-  {
-   "titulo": "Un ciberataque apaga vitrinas frigoríficas en supermercados franceses",
-   "url": "https://unaaldia.hispasec.com/un-ciberataque-apaga-vitrinas-frigorificas-en-supermercados-franceses/?utm_source=rss&utm_medium=rss&utm_campaign=un-ciberataque-apaga-vitrinas-frigorificas-en-supermercados-franceses",
-   "fecha": "2026-10-14T10:36:08.000Z",
    "fuente": "hispasec"
   }
  ]
