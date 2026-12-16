@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T05:03:12.787Z",
+ "actualizado": "2026-12-16T20:18:28.500Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,6 +81,126 @@
  ],
  "items": [
   {
+   "titulo": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "fecha": "2026-12-16T19:26:51.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "fecha": "2026-12-16T19:04:36.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "fecha": "2026-12-16T18:49:03.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "fecha": "2026-12-16T18:15:05.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "fecha": "2026-12-16T17:00:55.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "fecha": "2026-12-16T16:56:17.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "fecha": "2026-12-16T16:46:07.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Vulnerabilidades críticas de ModSecurity permiten filtrar secretos en servidores Apache",
+   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidades-criticas-de.html",
+   "fecha": "2026-12-16T16:30:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+   "url": "https://isc.sans.edu/diary/rss/33632",
+   "fecha": "2026-12-16T15:38:20.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "fecha": "2026-12-16T15:28:51.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "fecha": "2026-12-16T15:16:11.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "fecha": "2026-12-16T15:00:10.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "fecha": "2026-12-16T13:01:09.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "fecha": "2026-12-16T12:54:08.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hacking the Law",
+   "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+   "fecha": "2026-12-16T12:02:57.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "Rebuild the planet",
+   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "fecha": "2026-12-16T11:46:04.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Oracle24Shell: vulnerabilidad crítica en Oracle >9 y con 24 años de antiguedad",
+   "url": "https://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html",
+   "fecha": "2026-12-16T11:45:53.512Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "fecha": "2026-12-16T11:24:34.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Microsoft fixes Windows Hello issues caused by December updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "fecha": "2026-12-16T10:54:04.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "fecha": "2026-12-16T09:34:00.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
    "titulo": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
    "url": "https://isc.sans.edu/diary/rss/33630",
    "fecha": "2026-12-16T04:25:11.000Z",
@@ -105,54 +225,6 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "fecha": "2026-12-15T20:53:52.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "fecha": "2026-12-15T20:00:03.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "fecha": "2026-12-15T16:22:43.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "fecha": "2026-12-15T16:18:25.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "fecha": "2026-12-15T16:10:25.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "fecha": "2026-12-15T16:00:30.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Cloud security: Credentials can be rotated, but trust can't",
-   "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "fecha": "2026-12-15T15:01:11.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "fecha": "2026-12-15T14:27:17.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Apple Patches December 2026, (Tue, Dec 15th)",
    "url": "https://isc.sans.edu/diary/rss/33626",
    "fecha": "2026-12-15T13:33:19.000Z",
@@ -163,18 +235,6 @@
    "url": "https://blog.segu-info.com.ar/2026/12/certbot-actualiza-p-256-por-p-384-en.html",
    "fecha": "2026-12-15T13:30:00.000Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "fecha": "2026-12-15T12:40:00.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "fecha": "2026-12-15T12:35:00.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "AI Recovers Typing from Audio",
@@ -217,42 +277,6 @@
    "url": "https://blog.segu-info.com.ar/2026/12/operacion-dystopia-ransomware-akira-is.html",
    "fecha": "2026-12-15T12:00:00.000Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "Woolworths reports $180 million sales loss after cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "fecha": "2026-12-15T11:14:19.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "fecha": "2026-12-15T11:00:00.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "fecha": "2026-12-15T09:54:27.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "fecha": "2026-12-15T09:27:30.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "fecha": "2026-12-15T08:55:30.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "fecha": "2026-12-15T08:46:42.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "Divulgación de información confidencial en la API de Kubysoft",
@@ -339,28 +363,10 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Billeteras Ledger de Bitcoin con direcciones Taproot \"bc1p\" vaciadas",
-   "url": "https://blog.segu-info.com.ar/2026/12/billeteras-ledger-de-bitcoin-con.html",
-   "fecha": "2026-12-12T13:30:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
    "fecha": "2026-12-11T22:06:33.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "#NemesIIS es terrible, parchea YA!",
-   "url": "https://blog.segu-info.com.ar/2026/12/nemesiis-es-terrible-parchea-ya.html",
-   "fecha": "2026-12-11T19:40:04.788Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-   "url": "https://isc.sans.edu/diary/rss/33616",
-   "fecha": "2026-12-11T18:57:58.000Z",
-   "fuente": "sans-isc"
   },
   {
    "titulo": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -397,12 +403,6 @@
    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
    "fecha": "2026-12-09T00:42:14.000Z",
    "fuente": "krebs"
-  },
-  {
-   "titulo": "What Apple Knows About Its Users",
-   "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-   "fecha": "2026-12-08T12:07:27.000Z",
-   "fuente": "schneier"
   },
   {
    "titulo": "Lawmakers Probe Data Security at ID Verification Firms",
