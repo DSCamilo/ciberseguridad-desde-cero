@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:40:51.510Z",
+ "actualizado": "2026-12-16T05:03:12.787Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,16 +81,184 @@
  ],
  "items": [
   {
+   "titulo": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+   "url": "https://isc.sans.edu/diary/rss/33630",
+   "fecha": "2026-12-16T04:25:11.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "fecha": "2026-12-16T03:00:29.000Z",
+   "fuente": "krebs"
+  },
+  {
+   "titulo": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+   "url": "https://isc.sans.edu/diary/rss/33628",
+   "fecha": "2026-12-16T00:11:40.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Redsys e INDRA (España) confirman ciberataques y robos de tarjetas",
+   "url": "https://blog.segu-info.com.ar/2026/12/redsys-espana-confirma-robo-de-datos-de.html",
+   "fecha": "2026-12-15T20:55:48.041Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "fecha": "2026-12-15T20:53:52.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "fecha": "2026-12-15T20:00:03.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "fecha": "2026-12-15T16:22:43.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "fecha": "2026-12-15T16:18:25.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "fecha": "2026-12-15T16:10:25.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "fecha": "2026-12-15T16:00:30.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Cloud security: Credentials can be rotated, but trust can't",
+   "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "fecha": "2026-12-15T15:01:11.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "fecha": "2026-12-15T14:27:17.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Apple Patches December 2026, (Tue, Dec 15th)",
+   "url": "https://isc.sans.edu/diary/rss/33626",
+   "fecha": "2026-12-15T13:33:19.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Certbot: actualiza P-256 por P-384 en millones de sitios",
+   "url": "https://blog.segu-info.com.ar/2026/12/certbot-actualiza-p-256-por-p-384-en.html",
+   "fecha": "2026-12-15T13:30:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "fecha": "2026-12-15T12:40:00.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "fecha": "2026-12-15T12:35:00.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "AI Recovers Typing from Audio",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+   "fecha": "2026-12-15T12:03:49.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "Siemens Polarion",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "fecha": "2026-12-15T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Siemens COMOS",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+   "fecha": "2026-12-15T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Siemens WIBU CodeMeter Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "fecha": "2026-12-15T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Schneider Electric PowerLogic Engineering Suite",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "fecha": "2026-12-15T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+   "fecha": "2026-12-15T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Operación Dystopia: Ransomware Akira is dead",
+   "url": "https://blog.segu-info.com.ar/2026/12/operacion-dystopia-ransomware-akira-is.html",
+   "fecha": "2026-12-15T12:00:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Woolworths reports $180 million sales loss after cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "fecha": "2026-12-15T11:14:19.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "fecha": "2026-12-15T11:00:00.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "fecha": "2026-12-15T09:54:27.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "fecha": "2026-12-15T09:27:30.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "fecha": "2026-12-15T08:55:30.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+   "fecha": "2026-12-15T08:46:42.000Z",
+   "fuente": "thehackernews"
+  },
+  {
    "titulo": "Divulgación de información confidencial en la API de Kubysoft",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-confidencial-en-la-api-de-kubysoft",
    "fecha": "2026-12-15T08:16:00.000Z",
    "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Barnes & Noble discloses data breach exposing customer info",
-   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "fecha": "2026-12-15T07:29:12.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
@@ -99,88 +267,16 @@
    "fuente": "sans-isc"
   },
   {
-   "titulo": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "fecha": "2026-12-14T21:56:54.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Official Windows Mailbird installer compromised to push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "fecha": "2026-12-14T20:59:49.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "fecha": "2026-12-14T19:32:22.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "Upcoming Speaking Engagements",
    "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
    "fecha": "2026-12-14T17:09:37.000Z",
    "fuente": "schneier"
   },
   {
-   "titulo": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "fecha": "2026-12-14T17:01:55.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "fecha": "2026-12-14T16:52:05.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "fecha": "2026-12-14T16:36:17.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "#NemesIIS: cómo comprobar la exposición de IIS y buscar explotación",
    "url": "https://blog.segu-info.com.ar/2026/12/nemesiis-como-comprobar-la-exposicion.html",
    "fecha": "2026-12-14T16:19:00.000Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "fecha": "2026-12-14T15:37:39.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Backup is now a security control: Building the 2027 MSP stack",
-   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "fecha": "2026-12-14T15:01:11.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "fecha": "2026-12-14T14:04:56.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "fecha": "2026-12-14T13:16:33.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "fecha": "2026-12-14T13:16:08.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "fecha": "2026-12-14T12:53:26.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "AI Solves J.O. Mauborgone’s 1915 Cipher",
@@ -193,30 +289,6 @@
    "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidades-criticas-en-mediatek.html",
    "fecha": "2026-12-14T12:02:00.000Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-   "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-   "fecha": "2026-12-14T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-   "fecha": "2026-12-14T11:40:03.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "fecha": "2026-12-14T10:59:08.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "fecha": "2026-12-14T10:03:00.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "Múltiples vulnerabilidades en el módulo de NACEX para PrestaShop",
@@ -291,58 +363,16 @@
    "fuente": "sans-isc"
   },
   {
-   "titulo": "Preparación para la transición a la criptografía poscuántica (3 de 3)",
-   "url": "https://blog.segu-info.com.ar/2026/12/preparacion-para-la-transicion-la_01348012177.html",
-   "fecha": "2026-12-11T16:00:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
    "fecha": "2026-12-11T13:07:34.000Z",
    "fuente": "krebs"
   },
   {
-   "titulo": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-   "url": "https://isc.sans.edu/diary/rss/33604",
-   "fecha": "2026-12-11T12:37:07.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "Stealing Cryptocurrency Using Look-Alike Addresses",
    "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
    "fecha": "2026-12-11T12:04:04.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
-   "url": "https://isc.sans.edu/diary/rss/33608",
-   "fecha": "2026-12-11T12:00:14.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "fecha": "2026-12-11T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Parche de emergencia para OTRA vulnerabilidad de ejecución remota de código (RCE) en IIS, explotada activamente (CVE-2026-105519)",
-   "url": "https://blog.segu-info.com.ar/2026/12/parche-de-emergencia-para-otra.html",
-   "fecha": "2026-12-11T10:16:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-   "url": "https://isc.sans.edu/diary/rss/33606",
-   "fecha": "2026-12-11T02:00:03.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Biblioteca orjson de Python (238 millones de descargas mensuales) presenta vulnerabilidades de ejecución de código sin parchear",
-   "url": "https://blog.segu-info.com.ar/2026/12/biblioteca-orjson-de-python-238.html",
-   "fecha": "2026-12-10T20:07:48.604Z",
-   "fuente": "segu-info"
   },
   {
    "titulo": "Explorando las técnicas avanzadas de enumeración y fuerza bruta en ciberseguridad",
@@ -355,24 +385,6 @@
    "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
    "fecha": "2026-12-10T12:03:43.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "fecha": "2026-12-10T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Systerel S2OPC",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-   "fecha": "2026-12-10T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Sunhillo Sureline",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-   "fecha": "2026-12-10T12:00:00.000Z",
-   "fuente": "cisa"
   },
   {
    "titulo": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
@@ -390,12 +402,6 @@
    "titulo": "What Apple Knows About Its Users",
    "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
    "fecha": "2026-12-08T12:07:27.000Z",
-   "fuente": "schneier"
-  },
-  {
-   "titulo": "Privacy Violations in LLMs",
-   "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-   "fecha": "2026-12-07T12:03:20.000Z",
    "fuente": "schneier"
   },
   {
@@ -469,12 +475,6 @@
    "url": "https://www.welivesecurity.com/es/seguridad-corporativa/spoofing-email/",
    "fecha": "2026-11-05T13:10:00.000Z",
    "fuente": "welivesecurity"
-  },
-  {
-   "titulo": "Want to Rent an Internet Address at the White House?",
-   "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-   "fecha": "2026-11-05T04:36:17.000Z",
-   "fuente": "krebs"
   },
   {
    "titulo": "SlippyNunchucks abusó de Sogou Input Method para desplegar DarkVigil mediante secuestro de DNS",
