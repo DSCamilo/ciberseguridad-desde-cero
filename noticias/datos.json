@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T20:18:28.500Z",
+ "actualizado": "2026-12-17T17:13:59.228Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,46 +81,184 @@
  ],
  "items": [
   {
-   "titulo": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "fecha": "2026-12-16T19:26:51.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "fecha": "2026-12-16T19:04:36.000Z",
+   "titulo": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "fecha": "2026-12-17T16:38:25.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "fecha": "2026-12-16T18:49:03.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "fecha": "2026-12-16T18:15:05.000Z",
+   "titulo": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "fecha": "2026-12-17T15:29:51.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "fecha": "2026-12-16T17:00:55.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "fecha": "2026-12-16T16:56:17.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "fecha": "2026-12-16T16:46:07.000Z",
+   "titulo": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "fecha": "2026-12-17T15:01:11.000Z",
    "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "fecha": "2026-12-17T14:55:00.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "fecha": "2026-12-17T14:49:19.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "fecha": "2026-12-17T14:27:54.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "fecha": "2026-12-17T14:24:20.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "fecha": "2026-12-17T13:51:19.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Vulnerabilidad crítica en VPN Cisco ASA y FTD (CVE-2026-131524 - CVSS 10 de 10)",
+   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-de-vpn-cisco-asa.html",
+   "fecha": "2026-12-17T13:33:43.826Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "TikTok fined $2 bilion in Europe over addictive design",
+   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "fecha": "2026-12-17T13:24:48.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "fecha": "2026-12-17T12:57:41.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "fecha": "2026-12-17T12:40:00.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "fecha": "2026-12-17T12:21:42.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "New Cryptanalytic Results Against ECC",
+   "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+   "fecha": "2026-12-17T12:06:30.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "Inductive Automation Ignition",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "fecha": "2026-12-17T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Lantronix Inc. EDS5000",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "fecha": "2026-12-17T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "DPS Telecom NetGuardian832-G5",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "fecha": "2026-12-17T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Crebri Technologies ERP",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "fecha": "2026-12-17T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Tenda Technology Co. HG15",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "fecha": "2026-12-17T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
+   "titulo": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+   "url": "https://isc.sans.edu/diary/rss/33596",
+   "fecha": "2026-12-17T11:41:08.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "fecha": "2026-12-17T11:30:39.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Divulgación de información en el módulo JSON:API del núcleo de Drupal",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-en-el-modulo-jsonapi-del-nucleo-de-drupal",
+   "fecha": "2026-12-17T11:28:10.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "fecha": "2026-12-17T11:19:46.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "fecha": "2026-12-17T10:00:00.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Validación incorrecta de cabeceras HTTP en lighttpd",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/validacion-incorrecta-de-cabeceras-http-en-lighttpd",
+   "fecha": "2026-12-17T09:15:46.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Múltiples vulnerabilidades en 389 Directory Server de Red Hat",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-389-directory-server-de-red-hat",
+   "fecha": "2026-12-17T09:13:26.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Desbordamiento de búfer en productos de Cisco",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-cisco-0",
+   "fecha": "2026-12-17T09:03:51.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "Múltiples vulnerabilidades en CronosWeb de i2A Proyectos Informáticos",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos",
+   "fecha": "2026-12-17T09:01:35.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "fecha": "2026-12-17T08:47:35.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+   "url": "https://isc.sans.edu/diary/rss/33634",
+   "fecha": "2026-12-17T02:55:12.000Z",
+   "fuente": "sans-isc"
   },
   {
    "titulo": "Vulnerabilidades críticas de ModSecurity permiten filtrar secretos en servidores Apache",
@@ -135,70 +273,16 @@
    "fuente": "sans-isc"
   },
   {
-   "titulo": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "fecha": "2026-12-16T15:28:51.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "fecha": "2026-12-16T15:16:11.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "fecha": "2026-12-16T15:00:10.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "fecha": "2026-12-16T13:01:09.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "fecha": "2026-12-16T12:54:08.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Hacking the Law",
    "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
    "fecha": "2026-12-16T12:02:57.000Z",
    "fuente": "schneier"
   },
   {
-   "titulo": "Rebuild the planet",
-   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "fecha": "2026-12-16T11:46:04.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Oracle24Shell: vulnerabilidad crítica en Oracle >9 y con 24 años de antiguedad",
    "url": "https://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html",
    "fecha": "2026-12-16T11:45:53.512Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "fecha": "2026-12-16T11:24:34.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Microsoft fixes Windows Hello issues caused by December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "fecha": "2026-12-16T10:54:04.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "fecha": "2026-12-16T09:34:00.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
@@ -243,46 +327,10 @@
    "fuente": "schneier"
   },
   {
-   "titulo": "Siemens Polarion",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "fecha": "2026-12-15T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Siemens COMOS",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-   "fecha": "2026-12-15T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Siemens WIBU CodeMeter Runtime",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "fecha": "2026-12-15T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Schneider Electric PowerLogic Engineering Suite",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "fecha": "2026-12-15T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
-   "titulo": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-   "fecha": "2026-12-15T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
    "titulo": "Operación Dystopia: Ransomware Akira is dead",
    "url": "https://blog.segu-info.com.ar/2026/12/operacion-dystopia-ransomware-akira-is.html",
    "fecha": "2026-12-15T12:00:00.000Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "Divulgación de información confidencial en la API de Kubysoft",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-confidencial-en-la-api-de-kubysoft",
-   "fecha": "2026-12-15T08:16:00.000Z",
-   "fuente": "incibe-avisos"
   },
   {
    "titulo": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
@@ -315,52 +363,10 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Múltiples vulnerabilidades en el módulo de NACEX para PrestaShop",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-modulo-de-nacex-para-prestashop",
-   "fecha": "2026-12-14T08:33:17.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en NetScaler Console de Citrix",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-netscaler-console-de-citrix",
-   "fecha": "2026-12-14T08:26:59.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Inyección de código en Vault de Autodesk",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-vault-de-autodesk",
-   "fecha": "2026-12-14T08:26:58.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Desbordamiento de búfer en productos de HPE",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-hpe-0",
-   "fecha": "2026-12-14T08:26:57.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
    "titulo": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
    "url": "https://isc.sans.edu/diary/rss/33622",
    "fecha": "2026-12-14T06:30:32.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-   "url": "https://isc.sans.edu/diary/rss/33620",
-   "fecha": "2026-12-14T02:00:02.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-   "url": "https://isc.sans.edu/diary/rss/33618",
-   "fecha": "2026-12-13T15:02:32.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "ARTEX: defensa contra agentes de IA que automatizan ataques",
-   "url": "https://blog.segu-info.com.ar/2026/12/artex-defensa-contra-agentes-de-ia-que.html",
-   "fecha": "2026-12-13T14:30:00.000Z",
-   "fuente": "segu-info"
   },
   {
    "titulo": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
@@ -390,12 +396,6 @@
    "titulo": "Character.ai Wants to Sell Its Personal Data",
    "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
    "fecha": "2026-12-10T12:03:43.000Z",
-   "fuente": "schneier"
-  },
-  {
-   "titulo": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-   "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-   "fecha": "2026-12-09T12:03:32.000Z",
    "fuente": "schneier"
   },
   {
