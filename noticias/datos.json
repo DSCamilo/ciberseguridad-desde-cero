@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T17:13:59.228Z",
+ "actualizado": "2026-12-18T16:47:10.647Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,82 +81,136 @@
  ],
  "items": [
   {
-   "titulo": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "fecha": "2026-12-17T16:38:25.000Z",
+   "titulo": "Vulnerabilidad crítica en JSON.parse de Node.js 26 permitiría la ejecución remota de código sin necesidad de autenticación",
+   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html",
+   "fecha": "2026-12-18T15:30:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "fecha": "2026-12-18T15:00:10.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "fecha": "2026-12-17T15:29:51.000Z",
+   "titulo": "Dirty Wrap: vulnerabilidad en Linux permite a usuarios locales obtener root (CVE-2026-145930)",
+   "url": "https://blog.segu-info.com.ar/2026/12/dirty-wrap-vulnerabilidad-en-linux.html",
+   "fecha": "2026-12-18T12:30:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "fecha": "2026-12-18T12:02:23.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "AI Used to Recover Shredded Documents",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+   "fecha": "2026-12-18T12:01:55.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "fecha": "2026-12-18T11:37:38.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "fecha": "2026-12-18T11:25:19.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "fecha": "2026-12-18T11:24:48.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "fecha": "2026-12-17T15:01:11.000Z",
+   "titulo": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "fecha": "2026-12-18T11:13:35.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "fecha": "2026-12-18T10:20:40.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "fecha": "2026-12-17T14:55:00.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "fecha": "2026-12-17T14:49:19.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "fecha": "2026-12-17T14:27:54.000Z",
+   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "fecha": "2026-12-18T09:16:32.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "fecha": "2026-12-17T14:24:20.000Z",
+   "titulo": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "fecha": "2026-12-18T08:56:08.000Z",
    "fuente": "thehackernews"
   },
   {
-   "titulo": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "fecha": "2026-12-17T13:51:19.000Z",
+   "titulo": "1Password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "fecha": "2026-12-18T08:13:51.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "fecha": "2026-12-18T06:04:58.000Z",
    "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "fecha": "2026-12-18T06:00:54.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "fecha": "2026-12-18T05:21:43.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+   "url": "https://isc.sans.edu/diary/rss/33640",
+   "fecha": "2026-12-18T03:05:10.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+   "url": "https://isc.sans.edu/diary/rss/33636",
+   "fecha": "2026-12-18T01:04:20.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "fecha": "2026-12-17T20:19:23.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "fecha": "2026-12-17T19:24:00.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Germany sends Android device alerts to Keenadu malware victims",
+   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "fecha": "2026-12-17T17:32:37.000Z",
+   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "Vulnerabilidad crítica en VPN Cisco ASA y FTD (CVE-2026-131524 - CVSS 10 de 10)",
    "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-de-vpn-cisco-asa.html",
    "fecha": "2026-12-17T13:33:43.826Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "TikTok fined $2 bilion in Europe over addictive design",
-   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "fecha": "2026-12-17T13:24:48.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "fecha": "2026-12-17T12:57:41.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "fecha": "2026-12-17T12:40:00.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "fecha": "2026-12-17T12:21:42.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "New Cryptanalytic Results Against ECC",
@@ -201,28 +255,10 @@
    "fuente": "sans-isc"
   },
   {
-   "titulo": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "fecha": "2026-12-17T11:30:39.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Divulgación de información en el módulo JSON:API del núcleo de Drupal",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-en-el-modulo-jsonapi-del-nucleo-de-drupal",
    "fecha": "2026-12-17T11:28:10.000Z",
    "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "fecha": "2026-12-17T11:19:46.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "fecha": "2026-12-17T10:00:00.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "Validación incorrecta de cabeceras HTTP en lighttpd",
@@ -247,12 +283,6 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos",
    "fecha": "2026-12-17T09:01:35.000Z",
    "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "fecha": "2026-12-17T08:47:35.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
@@ -333,40 +363,16 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-   "url": "https://isc.sans.edu/diary/rss/33624",
-   "fecha": "2026-12-15T02:00:03.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "Upcoming Speaking Engagements",
    "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
    "fecha": "2026-12-14T17:09:37.000Z",
    "fuente": "schneier"
   },
   {
-   "titulo": "#NemesIIS: cómo comprobar la exposición de IIS y buscar explotación",
-   "url": "https://blog.segu-info.com.ar/2026/12/nemesiis-como-comprobar-la-exposicion.html",
-   "fecha": "2026-12-14T16:19:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "AI Solves J.O. Mauborgone’s 1915 Cipher",
    "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
    "fecha": "2026-12-14T12:04:40.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "Vulnerabilidades críticas en MediaTek permiten unirse a redes WPA2/WPA3 (afectados ASUS, Xiaomi, TP-Link, Ubiquiti UniFi)",
-   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidades-criticas-en-mediatek.html",
-   "fecha": "2026-12-14T12:02:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
-   "url": "https://isc.sans.edu/diary/rss/33622",
-   "fecha": "2026-12-14T06:30:32.000Z",
-   "fuente": "sans-isc"
   },
   {
    "titulo": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
@@ -391,12 +397,6 @@
    "url": "https://www.incibe.es/incibe-cert/blog/explorando-las-tecnicas-avanzadas-de-enumeracion-y-fuerza-bruta-en-ciberseguridad",
    "fecha": "2026-12-10T16:21:40.000Z",
    "fuente": "incibe-blog"
-  },
-  {
-   "titulo": "Character.ai Wants to Sell Its Personal Data",
-   "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-   "fecha": "2026-12-10T12:03:43.000Z",
-   "fuente": "schneier"
   },
   {
    "titulo": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
