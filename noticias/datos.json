@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T16:47:10.647Z",
+ "actualizado": "2026-12-19T15:54:53.267Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,6 +81,90 @@
  ],
  "items": [
   {
+   "titulo": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "fecha": "2026-12-19T15:26:32.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "fecha": "2026-12-19T15:17:34.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Cómo armar tu propio anti-bots y agentes IA en Cloudflare Free (sin instalar agentes)",
+   "url": "https://blog.segu-info.com.ar/2026/12/como-armar-tu-propio-anti-bots-y.html",
+   "fecha": "2026-12-19T13:00:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "fecha": "2026-12-19T07:23:54.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "fecha": "2026-12-19T06:57:04.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "fecha": "2026-12-19T06:49:06.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "fecha": "2026-12-18T22:41:27.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Friday Squid Blogging: Two Hours of Squid",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+   "fecha": "2026-12-18T22:03:46.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "fecha": "2026-12-18T21:11:31.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "fecha": "2026-12-18T20:12:09.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "fecha": "2026-12-18T19:54:51.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Hackeo a 1Password: de una falsa entrevista laboral al compromiso del entorno de producción",
+   "url": "https://blog.segu-info.com.ar/2026/12/hackeo-1password-de-una-falsa.html",
+   "fecha": "2026-12-18T18:00:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "fecha": "2026-12-18T17:45:31.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "fecha": "2026-12-18T17:44:35.000Z",
+   "fuente": "thehackernews"
+  },
+  {
    "titulo": "Vulnerabilidad crítica en JSON.parse de Node.js 26 permitiría la ejecución remota de código sin necesidad de autenticación",
    "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html",
    "fecha": "2026-12-18T15:30:00.000Z",
@@ -111,6 +195,12 @@
    "fuente": "schneier"
   },
   {
+   "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "fecha": "2026-12-18T12:00:00.000Z",
+   "fuente": "cisa"
+  },
+  {
    "titulo": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
    "fecha": "2026-12-18T11:37:38.000Z",
@@ -129,52 +219,34 @@
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "fecha": "2026-12-18T11:13:35.000Z",
-   "fuente": "thehackernews"
+   "titulo": "Omisión de autenticación en Keycloak y Red Hat Single Sign-On",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign",
+   "fecha": "2026-12-18T09:39:31.000Z",
+   "fuente": "incibe-avisos"
   },
   {
-   "titulo": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "fecha": "2026-12-18T10:20:40.000Z",
-   "fuente": "bleepingcomputer"
+   "titulo": "Múltiples vulnerabilidades en productos de Broadcom",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
+   "fecha": "2026-12-18T09:34:07.000Z",
+   "fuente": "incibe-avisos"
   },
   {
-   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "fecha": "2026-12-18T09:16:32.000Z",
-   "fuente": "bleepingcomputer"
+   "titulo": "Múltiples vulnerabilidades en Samba",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-samba",
+   "fecha": "2026-12-18T09:24:46.000Z",
+   "fuente": "incibe-avisos"
   },
   {
-   "titulo": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "fecha": "2026-12-18T08:56:08.000Z",
-   "fuente": "thehackernews"
+   "titulo": "Múltiples vulnerabilidades en FUEL CMS de Daylight Studio",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio",
+   "fecha": "2026-12-18T09:07:36.000Z",
+   "fuente": "incibe-avisos"
   },
   {
-   "titulo": "1Password links November security breach to fake job interview",
-   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "fecha": "2026-12-18T08:13:51.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "fecha": "2026-12-18T06:04:58.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "fecha": "2026-12-18T06:00:54.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "fecha": "2026-12-18T05:21:43.000Z",
-   "fuente": "thehackernews"
+   "titulo": "Omisión de autenticación en SMA 1000 de SonicWall",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
+   "fecha": "2026-12-18T09:06:53.000Z",
+   "fuente": "incibe-avisos"
   },
   {
    "titulo": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
@@ -187,24 +259,6 @@
    "url": "https://isc.sans.edu/diary/rss/33636",
    "fecha": "2026-12-18T01:04:20.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Booking.com warns of third-party breach exposing ID verification data",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "fecha": "2026-12-17T20:19:23.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Redis suffers security breach exposing customer database backups",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "fecha": "2026-12-17T19:24:00.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Germany sends Android device alerts to Keenadu malware victims",
-   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "fecha": "2026-12-17T17:32:37.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "Vulnerabilidad crítica en VPN Cisco ASA y FTD (CVE-2026-131524 - CVSS 10 de 10)",
@@ -243,46 +297,10 @@
    "fuente": "cisa"
   },
   {
-   "titulo": "Tenda Technology Co. HG15",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "fecha": "2026-12-17T12:00:00.000Z",
-   "fuente": "cisa"
-  },
-  {
    "titulo": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
    "url": "https://isc.sans.edu/diary/rss/33596",
    "fecha": "2026-12-17T11:41:08.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Divulgación de información en el módulo JSON:API del núcleo de Drupal",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-en-el-modulo-jsonapi-del-nucleo-de-drupal",
-   "fecha": "2026-12-17T11:28:10.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Validación incorrecta de cabeceras HTTP en lighttpd",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/validacion-incorrecta-de-cabeceras-http-en-lighttpd",
-   "fecha": "2026-12-17T09:15:46.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en 389 Directory Server de Red Hat",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-389-directory-server-de-red-hat",
-   "fecha": "2026-12-17T09:13:26.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Desbordamiento de búfer en productos de Cisco",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-cisco-0",
-   "fecha": "2026-12-17T09:03:51.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en CronosWeb de i2A Proyectos Informáticos",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos",
-   "fecha": "2026-12-17T09:01:35.000Z",
-   "fuente": "incibe-avisos"
   },
   {
    "titulo": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
@@ -345,22 +363,10 @@
    "fuente": "sans-isc"
   },
   {
-   "titulo": "Certbot: actualiza P-256 por P-384 en millones de sitios",
-   "url": "https://blog.segu-info.com.ar/2026/12/certbot-actualiza-p-256-por-p-384-en.html",
-   "fecha": "2026-12-15T13:30:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "AI Recovers Typing from Audio",
    "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
    "fecha": "2026-12-15T12:03:49.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "Operación Dystopia: Ransomware Akira is dead",
-   "url": "https://blog.segu-info.com.ar/2026/12/operacion-dystopia-ransomware-akira-is.html",
-   "fecha": "2026-12-15T12:00:00.000Z",
-   "fuente": "segu-info"
   },
   {
    "titulo": "Upcoming Speaking Engagements",
@@ -385,12 +391,6 @@
    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
    "fecha": "2026-12-11T13:07:34.000Z",
    "fuente": "krebs"
-  },
-  {
-   "titulo": "Stealing Cryptocurrency Using Look-Alike Addresses",
-   "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-   "fecha": "2026-12-11T12:04:04.000Z",
-   "fuente": "schneier"
   },
   {
    "titulo": "Explorando las técnicas avanzadas de enumeración y fuerza bruta en ciberseguridad",
