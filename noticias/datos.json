@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T15:54:53.267Z",
+ "actualizado": "2026-12-20T16:10:33.435Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,8 +81,14 @@
  ],
  "items": [
   {
-   "titulo": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "titulo": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "fecha": "2026-12-20T15:26:44.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
    "fecha": "2026-12-19T15:26:32.000Z",
    "fuente": "bleepingcomputer"
   },
@@ -211,12 +217,6 @@
    "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
    "fecha": "2026-12-18T11:25:19.000Z",
    "fuente": "thehackernews"
-  },
-  {
-   "titulo": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "fecha": "2026-12-18T11:24:48.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "Omisión de autenticación en Keycloak y Red Hat Single Sign-On",
