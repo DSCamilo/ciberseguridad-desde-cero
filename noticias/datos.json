@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T16:10:33.435Z",
+ "actualizado": "2026-12-21T20:15:32.591Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,21 +81,129 @@
  ],
  "items": [
   {
+   "titulo": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "fecha": "2026-12-21T19:02:59.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "fecha": "2026-12-21T18:53:31.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Más de 5.000 skills falsos inundan skills.sh y surge.sh con el fin de propagar malware",
+   "url": "https://blog.segu-info.com.ar/2026/12/mas-de-5000-skills-falsos-inundan.html",
+   "fecha": "2026-12-21T18:49:50.625Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "fecha": "2026-12-21T18:33:29.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "fecha": "2026-12-21T18:09:44.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "fecha": "2026-12-21T17:56:57.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "LastPass warns of new phishing attacks targeting master passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "fecha": "2026-12-21T16:01:21.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "fecha": "2026-12-21T15:26:55.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "fecha": "2026-12-21T15:10:41.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "fecha": "2026-12-21T15:01:11.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Google descubre una nueva forma de activar una vulnerabilidad crítica en el kernel de Linux (CVE-2026-98432)",
+   "url": "https://blog.segu-info.com.ar/2026/12/google-descubre-una-nueva-forma-de.html",
+   "fecha": "2026-12-21T12:58:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "fecha": "2026-12-21T12:56:24.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "fecha": "2026-12-21T12:29:54.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "fecha": "2026-12-21T12:21:36.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+   "url": "https://isc.sans.edu/diary/rss/33644",
+   "fecha": "2026-12-21T12:07:47.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Meta Spies on Muse Conversations",
+   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "fecha": "2026-12-21T12:02:10.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "European railway operator Eurostar discloses data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "fecha": "2026-12-21T11:38:02.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "fecha": "2026-12-21T11:30:25.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "fecha": "2026-12-21T03:53:54.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+   "url": "https://isc.sans.edu/diary/rss/33642",
+   "fecha": "2026-12-21T02:05:17.000Z",
+   "fuente": "sans-isc"
+  },
+  {
    "titulo": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
    "fecha": "2026-12-20T15:26:44.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "fecha": "2026-12-19T15:26:32.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "fecha": "2026-12-19T15:17:34.000Z",
    "fuente": "bleepingcomputer"
   },
   {
@@ -105,52 +213,10 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "fecha": "2026-12-19T07:23:54.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "fecha": "2026-12-19T06:57:04.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "fecha": "2026-12-19T06:49:06.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "fecha": "2026-12-18T22:41:27.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "Friday Squid Blogging: Two Hours of Squid",
    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
    "fecha": "2026-12-18T22:03:46.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "fecha": "2026-12-18T21:11:31.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "fecha": "2026-12-18T20:12:09.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Side-channel attack could leak 1Password vault data to any site",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "fecha": "2026-12-18T19:54:51.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "Hackeo a 1Password: de una falsa entrevista laboral al compromiso del entorno de producción",
@@ -159,40 +225,16 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "fecha": "2026-12-18T17:45:31.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "fecha": "2026-12-18T17:44:35.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Vulnerabilidad crítica en JSON.parse de Node.js 26 permitiría la ejecución remota de código sin necesidad de autenticación",
    "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html",
    "fecha": "2026-12-18T15:30:00.000Z",
    "fuente": "segu-info"
   },
   {
-   "titulo": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "fecha": "2026-12-18T15:00:10.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "Dirty Wrap: vulnerabilidad en Linux permite a usuarios locales obtener root (CVE-2026-145930)",
    "url": "https://blog.segu-info.com.ar/2026/12/dirty-wrap-vulnerabilidad-en-linux.html",
    "fecha": "2026-12-18T12:30:00.000Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "fecha": "2026-12-18T12:02:23.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "AI Used to Recover Shredded Documents",
@@ -205,18 +247,6 @@
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
    "fecha": "2026-12-18T12:00:00.000Z",
    "fuente": "cisa"
-  },
-  {
-   "titulo": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "fecha": "2026-12-18T11:37:38.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "fecha": "2026-12-18T11:25:19.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "Omisión de autenticación en Keycloak y Red Hat Single Sign-On",
@@ -327,12 +357,6 @@
    "fuente": "schneier"
   },
   {
-   "titulo": "Oracle24Shell: vulnerabilidad crítica en Oracle >9 y con 24 años de antiguedad",
-   "url": "https://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html",
-   "fecha": "2026-12-16T11:45:53.512Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
    "url": "https://isc.sans.edu/diary/rss/33630",
    "fecha": "2026-12-16T04:25:11.000Z",
@@ -343,24 +367,6 @@
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "fecha": "2026-12-16T03:00:29.000Z",
    "fuente": "krebs"
-  },
-  {
-   "titulo": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33628",
-   "fecha": "2026-12-16T00:11:40.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Redsys e INDRA (España) confirman ciberataques y robos de tarjetas",
-   "url": "https://blog.segu-info.com.ar/2026/12/redsys-espana-confirma-robo-de-datos-de.html",
-   "fecha": "2026-12-15T20:55:48.041Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "Apple Patches December 2026, (Tue, Dec 15th)",
-   "url": "https://isc.sans.edu/diary/rss/33626",
-   "fecha": "2026-12-15T13:33:19.000Z",
-   "fuente": "sans-isc"
   },
   {
    "titulo": "AI Recovers Typing from Audio",
@@ -378,12 +384,6 @@
    "titulo": "AI Solves J.O. Mauborgone’s 1915 Cipher",
    "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
    "fecha": "2026-12-14T12:04:40.000Z",
-   "fuente": "schneier"
-  },
-  {
-   "titulo": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-   "fecha": "2026-12-11T22:06:33.000Z",
    "fuente": "schneier"
   },
   {
@@ -504,18 +504,6 @@
    "titulo": "Node.js corrige fallos graves de TLS y Brotli en sus ramas 26, 24 y 22",
    "url": "https://unaaldia.hispasec.com/node-js-corrige-fallos-graves-de-tls-y-brotli-en-sus-ramas-26-24-y-22/?utm_source=rss&utm_medium=rss&utm_campaign=node-js-corrige-fallos-graves-de-tls-y-brotli-en-sus-ramas-26-24-y-22",
    "fecha": "2026-10-23T08:01:02.000Z",
-   "fuente": "hispasec"
-  },
-  {
-   "titulo": "Node.js corrige un fallo en Brotli que abre la puerta a ejecución remota de código",
-   "url": "https://unaaldia.hispasec.com/node-js-corrige-un-fallo-en-brotli-que-abre-la-puerta-a-ejecucion-remota-de-codigo/?utm_source=rss&utm_medium=rss&utm_campaign=node-js-corrige-un-fallo-en-brotli-que-abre-la-puerta-a-ejecucion-remota-de-codigo",
-   "fecha": "2026-10-22T13:37:07.000Z",
-   "fuente": "hispasec"
-  },
-  {
-   "titulo": "PHP publica parches de urgencia por dos fallos críticos PHP2Shell con intentos de explotación",
-   "url": "https://unaaldia.hispasec.com/php-publica-parches-de-urgencia-por-dos-fallos-criticos-php2shell-con-intentos-de-explotacion/?utm_source=rss&utm_medium=rss&utm_campaign=php-publica-parches-de-urgencia-por-dos-fallos-criticos-php2shell-con-intentos-de-explotacion",
-   "fecha": "2026-10-21T19:41:51.000Z",
    "fuente": "hispasec"
   }
  ]
