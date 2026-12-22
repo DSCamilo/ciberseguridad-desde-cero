@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T20:15:32.591Z",
+ "actualizado": "2026-12-22T17:59:00.098Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,16 +81,142 @@
  ],
  "items": [
   {
-   "titulo": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "fecha": "2026-12-21T19:02:59.000Z",
+   "titulo": "GPT-6.3 Astra utilizó años de actualizaciones de Windows para lograr la recuperación de BitLocker",
+   "url": "https://blog.segu-info.com.ar/2026/12/gpt-63-astra-utilizo-anos-de.html",
+   "fecha": "2026-12-22T17:38:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "fecha": "2026-12-22T16:32:08.000Z",
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "fecha": "2026-12-21T18:53:31.000Z",
+   "titulo": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "fecha": "2026-12-22T15:36:47.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "fecha": "2026-12-22T14:53:38.000Z",
    "fuente": "thehackernews"
+  },
+  {
+   "titulo": "OpenWrt corrige una vulnerabilidad que permite acceso root y presente desde hace 13 años",
+   "url": "https://blog.segu-info.com.ar/2026/12/openwrt-corrige-una-vulnerabilidad-que.html",
+   "fecha": "2026-12-22T13:26:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Archetyp dark web marketplace admin gets nine years in prison",
+   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "fecha": "2026-12-22T12:17:34.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "fecha": "2026-12-22T12:01:04.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "fecha": "2026-12-22T12:00:00.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "fecha": "2026-12-22T11:11:31.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "fecha": "2026-12-22T10:05:05.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Múltiples vulnerabilidades en el paquete PHP de Synology",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-paquete-php-de-synology",
+   "fecha": "2026-12-22T09:08:57.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "fecha": "2026-12-22T09:01:11.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Invalidación incorrecta de sesión en Nexus Repository 3 de Sonatype",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-sonatype",
+   "fecha": "2026-12-22T08:58:26.000Z",
+   "fuente": "incibe-avisos"
+  },
+  {
+   "titulo": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "fecha": "2026-12-22T08:51:20.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "fecha": "2026-12-22T07:33:08.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+   "url": "https://isc.sans.edu/diary/rss/33648",
+   "fecha": "2026-12-22T06:48:16.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "fecha": "2026-12-22T02:39:40.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "fecha": "2026-12-22T02:28:11.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "fecha": "2026-12-22T02:26:28.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "url": "https://isc.sans.edu/diary/rss/33646",
+   "fecha": "2026-12-22T02:00:02.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "fecha": "2026-12-21T23:05:56.000Z",
+   "fuente": "krebs"
+  },
+  {
+   "titulo": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "fecha": "2026-12-21T23:00:16.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "fecha": "2026-12-21T21:02:55.000Z",
+   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "Más de 5.000 skills falsos inundan skills.sh y surge.sh con el fin de propagar malware",
@@ -99,70 +225,10 @@
    "fuente": "segu-info"
   },
   {
-   "titulo": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "fecha": "2026-12-21T18:33:29.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "fecha": "2026-12-21T18:09:44.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "fecha": "2026-12-21T17:56:57.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "LastPass warns of new phishing attacks targeting master passwords",
-   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "fecha": "2026-12-21T16:01:21.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "fecha": "2026-12-21T15:26:55.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "fecha": "2026-12-21T15:10:41.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "fecha": "2026-12-21T15:01:11.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
    "titulo": "Google descubre una nueva forma de activar una vulnerabilidad crítica en el kernel de Linux (CVE-2026-98432)",
    "url": "https://blog.segu-info.com.ar/2026/12/google-descubre-una-nueva-forma-de.html",
    "fecha": "2026-12-21T12:58:00.000Z",
    "fuente": "segu-info"
-  },
-  {
-   "titulo": "Nestlé data breach exposed information of 1 million accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "fecha": "2026-12-21T12:56:24.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "fecha": "2026-12-21T12:29:54.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "fecha": "2026-12-21T12:21:36.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
@@ -177,34 +243,22 @@
    "fuente": "schneier"
   },
   {
-   "titulo": "European railway operator Eurostar discloses data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "fecha": "2026-12-21T11:38:02.000Z",
-   "fuente": "bleepingcomputer"
+   "titulo": "Múltiples vulnerabilidades en productos de HPE",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-6",
+   "fecha": "2026-12-21T09:13:46.000Z",
+   "fuente": "incibe-avisos"
   },
   {
-   "titulo": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "fecha": "2026-12-21T11:30:25.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "fecha": "2026-12-21T03:53:54.000Z",
-   "fuente": "bleepingcomputer"
+   "titulo": "Uso de una semilla predecible en productos de ConnectWise",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/uso-de-una-semilla-predecible-en-productos-de-connectwise",
+   "fecha": "2026-12-21T09:07:17.000Z",
+   "fuente": "incibe-avisos"
   },
   {
    "titulo": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
    "url": "https://isc.sans.edu/diary/rss/33642",
    "fecha": "2026-12-21T02:05:17.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "fecha": "2026-12-20T15:26:44.000Z",
-   "fuente": "bleepingcomputer"
   },
   {
    "titulo": "Cómo armar tu propio anti-bots y agentes IA en Cloudflare Free (sin instalar agentes)",
@@ -255,30 +309,6 @@
    "fuente": "incibe-avisos"
   },
   {
-   "titulo": "Múltiples vulnerabilidades en productos de Broadcom",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
-   "fecha": "2026-12-18T09:34:07.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en Samba",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-samba",
-   "fecha": "2026-12-18T09:24:46.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Múltiples vulnerabilidades en FUEL CMS de Daylight Studio",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio",
-   "fecha": "2026-12-18T09:07:36.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
-   "titulo": "Omisión de autenticación en SMA 1000 de SonicWall",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
-   "fecha": "2026-12-18T09:06:53.000Z",
-   "fuente": "incibe-avisos"
-  },
-  {
    "titulo": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
    "url": "https://isc.sans.edu/diary/rss/33640",
    "fecha": "2026-12-18T03:05:10.000Z",
@@ -289,12 +319,6 @@
    "url": "https://isc.sans.edu/diary/rss/33636",
    "fecha": "2026-12-18T01:04:20.000Z",
    "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Vulnerabilidad crítica en VPN Cisco ASA y FTD (CVE-2026-131524 - CVSS 10 de 10)",
-   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-de-vpn-cisco-asa.html",
-   "fecha": "2026-12-17T13:33:43.826Z",
-   "fuente": "segu-info"
   },
   {
    "titulo": "New Cryptanalytic Results Against ECC",
@@ -339,28 +363,10 @@
    "fuente": "sans-isc"
   },
   {
-   "titulo": "Vulnerabilidades críticas de ModSecurity permiten filtrar secretos en servidores Apache",
-   "url": "https://blog.segu-info.com.ar/2026/12/vulnerabilidades-criticas-de.html",
-   "fecha": "2026-12-16T16:30:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
-   "titulo": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33632",
-   "fecha": "2026-12-16T15:38:20.000Z",
-   "fuente": "sans-isc"
-  },
-  {
    "titulo": "Hacking the Law",
    "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
    "fecha": "2026-12-16T12:02:57.000Z",
    "fuente": "schneier"
-  },
-  {
-   "titulo": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33630",
-   "fecha": "2026-12-16T04:25:11.000Z",
-   "fuente": "sans-isc"
   },
   {
    "titulo": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -453,12 +459,6 @@
    "fuente": "krebs"
   },
   {
-   "titulo": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-   "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-   "fecha": "2026-11-10T21:55:03.000Z",
-   "fuente": "krebs"
-  },
-  {
    "titulo": "Cereal: cómo Turla se oculta dentro de servidores Microsoft Exchange",
    "url": "https://www.welivesecurity.com/es/investigaciones/turla-cereal-microsoft-exchange/",
    "fecha": "2026-11-10T16:10:28.000Z",
@@ -493,18 +493,6 @@
    "url": "https://www.welivesecurity.com/es/investigaciones/gorbag-grupo-rusia-roba-informacion-organizaciones-ucrania/",
    "fecha": "2026-11-03T17:33:26.000Z",
    "fuente": "welivesecurity"
-  },
-  {
-   "titulo": "Seguridad en arquitectura de microservicios",
-   "url": "https://www.incibe.es/incibe-cert/blog/seguridad-en-arquitectura-de-microservicios",
-   "fecha": "2026-10-23T15:22:59.000Z",
-   "fuente": "incibe-blog"
-  },
-  {
-   "titulo": "Node.js corrige fallos graves de TLS y Brotli en sus ramas 26, 24 y 22",
-   "url": "https://unaaldia.hispasec.com/node-js-corrige-fallos-graves-de-tls-y-brotli-en-sus-ramas-26-24-y-22/?utm_source=rss&utm_medium=rss&utm_campaign=node-js-corrige-fallos-graves-de-tls-y-brotli-en-sus-ramas-26-24-y-22",
-   "fecha": "2026-10-23T08:01:02.000Z",
-   "fuente": "hispasec"
   }
  ]
 }
