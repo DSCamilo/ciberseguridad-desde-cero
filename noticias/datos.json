@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:46:02.071Z",
+ "actualizado": "2026-12-25T17:47:19.396Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,7 +81,67 @@
  ],
  "items": [
   {
-   "titulo": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "titulo": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "fecha": "2026-12-25T15:53:47.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "fecha": "2026-12-25T15:21:32.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Cazar a Artex: cómo detectamos frameworks de pentesting IA en Wazuh",
+   "url": "https://blog.segu-info.com.ar/2026/12/cazar-al-agente-como-detectamos-artex-y.html",
+   "fecha": "2026-12-25T12:30:00.000Z",
+   "fuente": "segu-info"
+  },
+  {
+   "titulo": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "url": "https://isc.sans.edu/diary/rss/33654",
+   "fecha": "2026-12-25T10:15:10.000Z",
+   "fuente": "sans-isc"
+  },
+  {
+   "titulo": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "fecha": "2026-12-25T10:01:01.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "fecha": "2026-12-25T09:15:38.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "fecha": "2026-12-25T06:53:34.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "fecha": "2026-12-25T06:09:38.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "fecha": "2026-12-25T05:46:28.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "fecha": "2026-12-24T20:35:45.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
    "fecha": "2026-12-24T16:02:30.000Z",
    "fuente": "thehackernews"
@@ -90,12 +150,6 @@
    "titulo": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
    "fecha": "2026-12-24T14:09:37.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "fecha": "2026-12-24T14:06:20.000Z",
    "fuente": "thehackernews"
   },
   {
@@ -135,30 +189,6 @@
    "fuente": "bleepingcomputer"
   },
   {
-   "titulo": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "fecha": "2026-12-24T09:24:19.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "fecha": "2026-12-24T09:24:16.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "fecha": "2026-12-24T06:32:03.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "fecha": "2026-12-24T05:48:28.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Casio says Yotpo breach exposed 1.35 million customer records",
    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
    "fecha": "2026-12-23T20:56:29.000Z",
@@ -168,24 +198,6 @@
    "titulo": "Australian agencies pause online services over holidays to thwart hackers",
    "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
    "fecha": "2026-12-23T20:19:22.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "fecha": "2026-12-23T19:36:16.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "fecha": "2026-12-23T18:33:14.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "fecha": "2026-12-23T17:40:49.000Z",
    "fuente": "bleepingcomputer"
   },
   {
@@ -327,12 +339,6 @@
    "fuente": "schneier"
   },
   {
-   "titulo": "Hackeo a 1Password: de una falsa entrevista laboral al compromiso del entorno de producción",
-   "url": "https://blog.segu-info.com.ar/2026/12/hackeo-1password-de-una-falsa.html",
-   "fecha": "2026-12-18T18:00:00.000Z",
-   "fuente": "segu-info"
-  },
-  {
    "titulo": "AI Used to Recover Shredded Documents",
    "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
    "fecha": "2026-12-18T12:01:55.000Z",
@@ -348,12 +354,6 @@
    "titulo": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
    "url": "https://isc.sans.edu/diary/rss/33640",
    "fecha": "2026-12-18T03:05:10.000Z",
-   "fuente": "sans-isc"
-  },
-  {
-   "titulo": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-   "url": "https://isc.sans.edu/diary/rss/33636",
-   "fecha": "2026-12-18T01:04:20.000Z",
    "fuente": "sans-isc"
   },
   {
