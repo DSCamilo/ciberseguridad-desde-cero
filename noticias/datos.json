@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:47:19.396Z",
+ "actualizado": "2026-12-26T16:52:10.140Z",
  "fuentes": [
   {
    "id": "cisa",
@@ -81,6 +81,60 @@
  ],
  "items": [
   {
+   "titulo": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "fecha": "2026-12-26T16:49:38.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "fecha": "2026-12-26T15:32:34.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "fecha": "2026-12-26T14:31:40.000Z",
+   "fuente": "bleepingcomputer"
+  },
+  {
+   "titulo": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "fecha": "2026-12-26T08:47:44.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "fecha": "2026-12-26T06:46:11.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "fecha": "2026-12-25T22:10:54.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+   "fecha": "2026-12-25T22:01:41.000Z",
+   "fuente": "schneier"
+  },
+  {
+   "titulo": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "fecha": "2026-12-25T18:28:52.000Z",
+   "fuente": "thehackernews"
+  },
+  {
+   "titulo": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "fecha": "2026-12-25T17:19:21.000Z",
+   "fuente": "thehackernews"
+  },
+  {
    "titulo": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
    "fecha": "2026-12-25T15:53:47.000Z",
@@ -117,40 +171,10 @@
    "fuente": "thehackernews"
   },
   {
-   "titulo": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "fecha": "2026-12-25T06:53:34.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "fecha": "2026-12-25T06:09:38.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "fecha": "2026-12-25T05:46:28.000Z",
-   "fuente": "thehackernews"
-  },
-  {
    "titulo": "Singapore healthcare data breach impacts 1.1 million people",
    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "fecha": "2026-12-24T20:35:45.000Z",
    "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "fecha": "2026-12-24T16:02:30.000Z",
-   "fuente": "thehackernews"
-  },
-  {
-   "titulo": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "fecha": "2026-12-24T14:09:37.000Z",
-   "fuente": "thehackernews"
   },
   {
    "titulo": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -180,24 +204,6 @@
    "titulo": "Microsoft shares mitigations for unpatched Windows SMB flaw",
    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
    "fecha": "2026-12-24T10:50:25.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "fecha": "2026-12-24T09:49:51.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "fecha": "2026-12-23T20:56:29.000Z",
-   "fuente": "bleepingcomputer"
-  },
-  {
-   "titulo": "Australian agencies pause online services over holidays to thwart hackers",
-   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "fecha": "2026-12-23T20:19:22.000Z",
    "fuente": "bleepingcomputer"
   },
   {
@@ -385,12 +391,6 @@
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "fecha": "2026-12-16T03:00:29.000Z",
    "fuente": "krebs"
-  },
-  {
-   "titulo": "AI Recovers Typing from Audio",
-   "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-   "fecha": "2026-12-15T12:03:49.000Z",
-   "fuente": "schneier"
   },
   {
    "titulo": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
